@@ -4,7 +4,7 @@ A Claude Code plugin and batch CLI pipeline that migrates Microsoft Fabric Wareh
 
 ## Who is this for?
 
-- **Field Data Engineers (FDEs)** running customer migrations
+- **Accelerate Data Forward Deployment Engineers (FDEs)** running customer migrations
 - **Customers** doing self-service stored-procedure-to-dbt conversions
 
 ## Pipeline Overview
